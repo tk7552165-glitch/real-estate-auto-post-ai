@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="vi">
 <head>
@@ -13,9 +14,16 @@
       <h1>REAL ESTATE<br><span>AUTO POST AI</span></h1>
       <p>Trợ lý tạo nội dung bất động sản phù hợp với từng hội nhóm.</p>
     </header>
+
     <section class="panel">
       <label for="property">Thông tin bất động sản *</label>
-      <textarea id="property" rows="7" placeholder="Ví dụ: Bán nhà tại..., diện tích..., giá..., pháp lý..."></textarea>
+      <textarea id="property" rows="7" placeholder="Tên dự án, diện tích, giá bán, vị trí, pháp lý..."></textarea>
+
+      <label for="photos">Hình ảnh bất động sản (tối đa 10 ảnh)</label>
+      <input id="photos" type="file" accept="image/*" multiple>
+      <p id="photoCount">Chưa chọn ảnh nào.</p>
+      <div id="photoPreview"></div>
+
       <div class="grid">
         <div>
           <label for="groupName">Tên hội nhóm</label>
@@ -31,13 +39,19 @@
           </select>
         </div>
       </div>
+
       <label for="groupRules">Nội quy / yêu cầu riêng của nhóm</label>
-      <textarea id="groupRules" rows="3" placeholder="Ví dụ: Không dùng quá nhiều biểu tượng, bắt buộc ghi giá..."></textarea>
+      <textarea id="groupRules" rows="3" placeholder="Nội quy hội nhóm..."></textarea>
+
       <button id="generate">Tạo bài viết bằng AI</button>
-      <p class="note">Công cụ hiện tạo bản nháp để bạn kiểm tra và tự đăng theo quy định của từng nhóm. Chưa tự động đăng lên Facebook.</p>
+      <p class="note">Bạn cần kiểm tra và tự đăng bài lên Facebook.</p>
     </section>
+
     <section class="panel result">
-      <div class="resultHead"><h2>Bài viết được tạo</h2><button class="secondary" id="copy" disabled>Sao chép</button></div>
+      <div class="resultHead">
+        <h2>Bài viết được tạo</h2>
+        <button class="secondary" id="copy" disabled>Sao chép</button>
+      </div>
       <pre id="output">Nội dung AI sẽ xuất hiện tại đây.</pre>
       <p id="status" role="status"></p>
     </section>
