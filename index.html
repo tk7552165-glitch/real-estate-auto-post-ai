@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REAL ESTATE AUTO POST AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">AI REAL ESTATE MARKETING</div>
+      <h1>REAL ESTATE<br><span>AUTO POST AI</span></h1>
+      <p>Trợ lý tạo nội dung bất động sản phù hợp với từng hội nhóm.</p>
+    </header>
+    <section class="panel">
+      <label for="property">Thông tin bất động sản *</label>
+      <textarea id="property" rows="7" placeholder="Ví dụ: Bán nhà tại..., diện tích..., giá..., pháp lý..."></textarea>
+      <div class="grid">
+        <div>
+          <label for="groupName">Tên hội nhóm</label>
+          <input id="groupName" placeholder="Ví dụ: Bất động sản Đà Lạt">
+        </div>
+        <div>
+          <label for="tone">Phong cách bài viết</label>
+          <select id="tone">
+            <option>Tự nhiên, chuyên nghiệp</option>
+            <option>Ngắn gọn, trực tiếp</option>
+            <option>Thân thiện, gần gũi</option>
+            <option>Phân tích, cung cấp thông tin</option>
+          </select>
+        </div>
+      </div>
+      <label for="groupRules">Nội quy / yêu cầu riêng của nhóm</label>
+      <textarea id="groupRules" rows="3" placeholder="Ví dụ: Không dùng quá nhiều biểu tượng, bắt buộc ghi giá..."></textarea>
+      <button id="generate">Tạo bài viết bằng AI</button>
+      <p class="note">Công cụ hiện tạo bản nháp để bạn kiểm tra và tự đăng theo quy định của từng nhóm. Chưa tự động đăng lên Facebook.</p>
+    </section>
+    <section class="panel result">
+      <div class="resultHead"><h2>Bài viết được tạo</h2><button class="secondary" id="copy" disabled>Sao chép</button></div>
+      <pre id="output">Nội dung AI sẽ xuất hiện tại đây.</pre>
+      <p id="status" role="status"></p>
+    </section>
+    <footer>REAL ESTATE AUTO POST AI · Bản thử nghiệm</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
