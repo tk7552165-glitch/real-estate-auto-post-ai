@@ -1,0 +1,10 @@
+{
+  "name": "real-estate-auto-post-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI assistant for drafting real-estate posts tailored to Facebook groups",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "openai": "^4.77.0" },
+  "engines": { "node": ">=18" }
+}
